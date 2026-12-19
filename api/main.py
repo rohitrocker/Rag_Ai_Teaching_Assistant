@@ -64,9 +64,10 @@ def ask_question(
 
         return result
 
-    except Exception as exc:
+    except Exception as e:
+        print("RAG ERROR:", repr(e))
 
         raise HTTPException(
             status_code=503,
-            detail=f"Unable to process question: {str(exc)}"
+            detail=str(e)
         )
