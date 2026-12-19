@@ -1,19 +1,13 @@
+# Downloaded videos
+videos/
+*.webm
+*.mp4
 
-# Virtual environments
+# Python environment
 venv/
 .venv/
-
-# Python cache
 __pycache__/
 *.py[cod]
 
 # Environment variables
 .env
-
-# Generated output
-prompt.txt
-response.txt
-
-# IDE
-.vscode/
-
