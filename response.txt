@@ -1,5 +1,7 @@
-You're wondering about the input type of Python's input function.
+That sounds like a great approach to teaching Python. I'll do my best to respond in a human way.
 
-So, in the video "Taking User Input in Python" (Video 10), at around 15 seconds into the video, it's mentioned that whenever you use the input function, Python takes whatever you enter as a string. This means that if you're entering a number, let's say, '5', what happens is that Python stores it in a variable as a string, not as an integer.
+"Where exactly should I put this input function code?" 
 
-For example, if you write "A = input()", and then type 5 when prompted, the value of A will be stored as '5', not 5.
+You can find the example of taking user input in the video titled 'Taking User Input in Python' at timestamp 79.44 seconds. Watch from there, and you'll see how it works. Specifically, pay attention to the part where it says "I zoom out a little so that it looks a little and it's fun. So it's a very simple thing." around 79.44 seconds.
+
+As for how much content is taught in this video, it covers the basic concept of taking user input using the `input()` function in Python programming.

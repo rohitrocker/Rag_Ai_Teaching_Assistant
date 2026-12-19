@@ -1,11 +1,19 @@
+
+# Virtual environments
+venv/
 .venv/
+
+# Python cache
 __pycache__/
-*.joblib
-*.mp4
-*.pdf
-*.wav
-*.webm
-*.mp3
-chroma_db/
-vector_store/
-videos/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Generated output
+prompt.txt
+response.txt
+
+# IDE
+.vscode/
+
